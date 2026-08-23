@@ -48,7 +48,7 @@ vapt-project/
 
 ### Setup
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/daipayan456-hub/vapt-framwork
 cd vapt-project
 chmod +x tools/**/*.sh tools/**/*.py
 pip3 install -r tools/requirements.txt
